@@ -1,0 +1,5 @@
+{
+  "name": "RunnerOps Dashboard",
+  "description": "A professional management and documentation dashboard for GitHub Actions self-hosted runners, featuring an AI assistant trained on GitHub's official documentation.",
+  "requestFramePermissions": []
+}
